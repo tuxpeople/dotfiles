@@ -8,6 +8,8 @@ export BAO_ADDR=https://openbao.lab.tdeutsch.ch
 export OP_SSH_PRIVATE_REF="op://Private/id_rsa/Private-Key"
 export OP_SSH_PUBLIC_REF="op://Private/id_rsa/public key"
 
+#export KUBECONFIG="$HOME/.kube/config:$(find $HOME/iCloudDrive/Allgemein/kubectl/ -type f -name '*.yaml' | tr '\n' ':' | sed 's/:$//')"
+
 # Homebrew path
 if [ "$(uname -m)" == "arm64" ]; then
 	eval $(/opt/homebrew/bin/brew shellenv bash)
